@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Online Notes/Diary Application (MERN Stack)
 This project is a secure online personal notes application built using the MERN stack (MongoDB, Express, React, Node.js).
 Users can register and log in securely, create notes, edit them, delete them, and pin important notes at the top.
@@ -63,3 +64,6 @@ It demonstrates MERN stack skills including authentication, CRUD operations, and
 
 This Online Notes App provides a smooth and secure experience for users to manage their personal notes digitally.
 It showcases strong concepts in full-stack development and modern UI design.
+
+# Notes-App
+>>>>>>> c9c9b1b404fe169d587119cd29933876f5335b3d
